@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>File Browser POC for MapLarge</title>
+</head>
+<body>
+    <h1>File Browser POC</h1>
+
+    <div id="controls">
+        <label>
+            Path:
+            <input id="pathInput" type="text" value="/" />
+        </label>
+        <button id="browseBtn">Browse</button>
+
+        <label>
+            Search:
+            <input id="searchInput" type="text" />
+        </label>
+        <label>
+            Recursive:
+            <input id="recursiveInput" type="checkbox" />
+        </label>
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="upload">
+        <h3>Upload</h3>
+        <input id="uploadFile" type="file" />
+        <button id="uploadBtn">Upload to current path</button>
+    </div>
+
+    <div id="stats"></div>
+
+    <h2>Directories</h2>
+    <ul id="dirList"></ul>
+
+    <h2>Files</h2>
+    <ul id="fileList"></ul>
+
+    <script type="module" src="/js/main.js"></script>
+</body>
+</html>
